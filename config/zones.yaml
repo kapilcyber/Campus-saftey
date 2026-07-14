@@ -1,0 +1,36 @@
+zones:
+  - id: zone_gate
+    name: Main Gate
+    zone_type: gate
+    is_restricted: false
+    max_occupancy: 50
+    polygon_coords:
+      - [0.0, 0.0]
+      - [1.0, 0.0]
+      - [1.0, 1.0]
+      - [0.0, 1.0]
+    allowed_roles: [student, staff, visitor]
+
+  - id: zone_class_a101
+    name: Classroom A-101
+    zone_type: classroom
+    is_restricted: false
+    max_occupancy: 40
+    polygon_coords:
+      - [0.0, 0.0]
+      - [1.0, 0.0]
+      - [1.0, 1.0]
+      - [0.0, 1.0]
+    allowed_roles: [student, staff]
+
+  - id: zone_server_room
+    name: Server Room
+    zone_type: restricted
+    is_restricted: true
+    max_occupancy: 5
+    polygon_coords:
+      - [0.2, 0.2]
+      - [0.8, 0.2]
+      - [0.8, 0.8]
+      - [0.2, 0.8]
+    allowed_roles: [staff]

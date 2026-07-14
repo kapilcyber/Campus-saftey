@@ -1,0 +1,20 @@
+# Camera definitions — synced to DB on startup; RTSP URLs overridden per deployment
+cameras:
+  - id: cam_gate_01
+    name: Main Gate
+    rtsp_url: "rtsp://placeholder/gate"
+    zone_id: zone_gate
+    fps_target: 5
+    enabled_modules: [face, detection, alert]
+  - id: cam_class_01
+    name: Classroom A-101
+    rtsp_url: "rtsp://placeholder/class"
+    zone_id: zone_class_a101
+    fps_target: 5
+    enabled_modules: [face, attendance, detection]
+  - id: cam_pc_webcam
+    name: PC Webcam (Test)
+    rtsp_url: "0"
+    zone_id: zone_gate
+    fps_target: 2
+    enabled_modules: [face, attendance, detection]

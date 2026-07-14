@@ -1,0 +1,10 @@
+models/
+data/
+*.pt
+.env
+__pycache__/
+.venv/
+node_modules/
+dist/
+test_campus.db
+training/runs/

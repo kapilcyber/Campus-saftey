@@ -1,0 +1,30 @@
+severity_rules:
+  fire:
+    severity: critical
+    dedupe_seconds: 30
+  smoke:
+    severity: critical
+    dedupe_seconds: 30
+  unknown_face:
+    severity: high
+    dedupe_seconds: 30
+    min_consecutive_frames: 3
+  restricted_zone:
+    severity: high
+    dedupe_seconds: 60
+  crowd_threshold:
+    severity: medium
+    dedupe_seconds: 120
+  stationary_object:
+    severity: medium
+    dedupe_seconds: 300
+    stationary_seconds: 120
+  fall:
+    severity: critical
+    dedupe_seconds: 60
+  violence:
+    severity: high
+    dedupe_seconds: 30
+
+crowd:
+  default_max_occupancy_multiplier: 1.0
